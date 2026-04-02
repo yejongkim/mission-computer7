@@ -73,7 +73,7 @@ class MissionComputer:
         key_thread = threading.Thread(target=self._wait_for_key, daemon=True)
         key_thread.start()
 
-        readings_per_average = 60  # 5분 / 5초 = 60회
+        readings_per_average = 60  
         reading_count = 0
 
         while not self._stop_event.is_set():
